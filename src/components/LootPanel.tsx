@@ -30,7 +30,6 @@ const LootPanel: React.FC<LootPanelProps> = ({ lootValue, setLootValue, netProfi
   }
 
   const totalLootExalts = (lootValue.divines * divinePrice) + lootValue.exalts
-  const lootPerPlayer = totalLootExalts / playerCount
   const profitPerPlayer = netProfit / playerCount
 
   return (

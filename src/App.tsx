@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react'
 import './App.css'
 import ConfigPanel from './components/ConfigPanel'
-import TabletSelector from './components/TabletSelector'
 import WaystoneSelector from './components/WaystoneSelector'
 import TallyPanel from './components/TallyPanel'
 import LootPanel from './components/LootPanel'
