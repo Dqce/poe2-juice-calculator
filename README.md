@@ -1,58 +1,100 @@
-# PoE2 Group Play Juice Calculator
+# PoE2 Juice Calculator
 
-A modern, clean calculator for Path of Exile 2 group play juicing costs and profit tracking.
+A comprehensive calculator for Path of Exile 2 group play, helping you track costs, manage loot, and maximize profits from juiced map runs.
 
 ## Features
 
-### ⚙️ Configuration Panel
-- **Tower Setup**: Configure tower cost and number of maps juiced
-- **Waystone Costs**: Set costs for Little Juiced, Semi Juiced, and Fully Juiced maps
-- **Tablet Costs**: Configure costs for Breach, Irradiated, Other, and Giga/Rerun tablets
-- All settings are automatically saved to localStorage
+- **Divine Currency Support**: Track both divines and exalts with automatic conversion
+- **Juice Configuration**: Set up juice nodes per setup and total costs
+- **Waystone Management**: Track Juiced and Super Juiced waystone costs
+- **Map Tally**: Count your runs and see real-time cost breakdowns
+- **Player Splits**: Calculate loot and profit splits for 2-6 players
+- **Crafting Guides**: Built-in tips for crafting waystones and juicing towers
+- **Persistent Storage**: All settings and data saved to localStorage
 
-### 🗺️ Waystone Types
-- Visual display of different waystone types with their modifiers
-- Trade link placeholders for easy access
-- Cost information for each type
+## Live Demo
 
-### 📊 Map Tally
-- **Running Session Tracker**: Add/remove maps as you run them
-- **Real-time Cost Calculation**: 
-  - Waystone costs
-  - Pro-rata tower setup costs
-  - Tablet costs (automatically calculated based on map type)
-- **Reset Session**: Clear all tallies to start fresh
+🌐 **[Try it live on GitHub Pages](https://dqce.github.io/poe2-juice-calculator/)**
 
-### 💰 Loot & Profit
-- **Loot Value Input**: Enter total loot value in exalts
-- **Net Profit Calculator**: Automatically calculates profit/loss
-- **Visual Indicators**: Green for profit, red for loss, gray for break-even
+## Getting Started
 
-## Default Values
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
 
-- **Tower Setup**: 100 exalts for 10 maps
-- **Waystones**: Little (10 ex), Semi (40 ex), Fully (300 ex)
-- **Tablets**: Breach (45 ex), Irradiated (30 ex), Other (30 ex), Giga (300 ex)
+### Installation
 
-## Usage
+1. Clone the repository:
+```bash
+git clone https://github.com/Dqce/poe2-juice-calculator.git
+cd poe2-juice-calculator
+```
 
-1. Configure your costs in the Configuration panel
-2. Use the Map Tally to track your running session
-3. Enter loot value to see your net profit
-4. All data is automatically saved to your browser
-
-## Development
-
+2. Install dependencies:
 ```bash
 npm install
+```
+
+3. Start development server:
+```bash
 npm run dev
 ```
 
-## Tech Stack
+4. Open [http://localhost:5173](http://localhost:5173) to view it in the browser
 
-- React 18
-- Vite
-- Modern CSS with responsive design
-- localStorage for data persistence
+## Usage
 
-Built by DQCE for PoE2 group play optimization.
+1. **Configure Settings**: Set up juice costs, waystone prices, and divine exchange rate
+2. **Add Maps**: Use the tally panel to track your juiced and super juiced map runs
+3. **Input Loot**: Enter your loot value in divines and exalts
+4. **Split Profits**: Choose how many players to split between (2-6)
+5. **View Results**: See real-time profit/loss calculations and per-player splits
+
+## Features in Detail
+
+### Currency System
+- Supports both divine orbs and exalts
+- Automatic conversion between currencies
+- Configurable divine price (default: 165 exalts)
+- Smart display format (shows "2 divines 15 exalts" instead of "345 exalts")
+
+### Cost Tracking
+- **Waystone Costs**: Separate tracking for Juiced (120 ex) and Super Juiced (320 ex) waystones
+- **Juice Setup**: Pro-rated cost per map based on total setup cost and nodes
+- **Real-time Updates**: All calculations update automatically as you input data
+
+### Group Play Support
+- **Player Splits**: Calculate fair distribution for 2-6 players
+- **Profit Tracking**: See individual profit/loss per player
+- **Persistent Data**: All settings and tallies saved between sessions
+
+### Crafting Guides
+- **Waystone Crafting**: Step-by-step guide for crafting optimal waystones
+- **Tower Juicing**: Tips for efficient tower setup and tablet usage
+- **Modal Interface**: Clean, accessible guides that don't clutter the main interface
+
+## Technology Stack
+
+- **React 19** with TypeScript
+- **Vite** for fast development and building
+- **CSS3** with custom styling and animations
+- **GitHub Pages** for hosting
+- **GitHub Actions** for automated deployment
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature-name`
+3. Commit changes: `git commit -am 'Add feature'`
+4. Push to branch: `git push origin feature-name`
+5. Submit a pull request
+
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## Support
+
+If you find this calculator helpful, please consider starring the repository! 
+
+For issues or feature requests, please open an issue on GitHub.
